@@ -51,12 +51,3 @@ _Voltage input/output sockets are Phoenix screw connectors_
 * **Mechanical Relay [most probably By Songle]**
 * **Onboard Relay Status light.**
 * **3-port output on the Relay for the option of NO/NC connectivity.**
-
-<br>
-<b>Update 07-Aug-2021 :</b>
-
-_This is just a few lines whilst the project makes it off the ground. Currently, the V1 (test boards) have been designed and manufactured - with one in my hands right now - However... there are currently a few issues surrounding the sudden unavailability of some chips I used on the board since design and manufacturing, so I'm currently waiting on backorders. As I can’t afford the cost to reorder the boards using alternative chips at the moment. The chips in question is the Motor IC - TB6612FNG (not strictly needed however will be needed for code testing for general rollout) and the other chip is an efuse/circuit protection IC TPS259621DDAR._
-
-_I am currently designing another board as part of a sponsorship with JLCPCB that is being designed with these shortages in mind. link to the other project here? So once that board is fully designed... hopefully in the next week or so - I'll put in an order for parts for both projects from LCSC (this saves on time and shipping costs) - albeit if the parts are back in stock._
-
-_This is the second PCB I've ever designed so this is a massive learning curve for me - so I'm expecting there to be a lot of design improvements on subsequent versions. i.e potentially using a ground plane - although there are quite a few overlapping traces, so would probably need a 4-layer board instead of the 2 which again brings up costs._
