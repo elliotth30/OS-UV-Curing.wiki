@@ -60,6 +60,3 @@ _This is just a few lines whilst the project makes it off the ground. Currently,
 _I am currently designing another board as part of a sponsorship with JLCPCB that is being designed with these shortages in mind. link to the other project here? So once that board is fully designed... hopefully in the next week or so - I'll put in an order for parts for both projects from LCSC (this saves on time and shipping costs) - albeit if the parts are back in stock._
 
 _This is the second PCB I've ever designed so this is a massive learning curve for me - so I'm expecting there to be a lot of design improvements on subsequent versions. i.e potentially using a ground plane - although there are quite a few overlapping traces, so would probably need a 4-layer board instead of the 2 which again brings up costs._
-
-<b>I hope you find that this project will be of any use to you or others! :)
-Please feel free to Share the project or support it! ...Donations are also welcome ;) </b>
